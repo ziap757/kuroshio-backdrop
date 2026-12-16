@@ -1,0 +1,5 @@
+{
+  "name": "kuroshio-backdrop",
+  "owner": { "name": "ziap757" },
+  "plugins": [{ "name": "kuroshio-backdrop", "source": "./" }]
+}
